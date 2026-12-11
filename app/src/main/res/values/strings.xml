@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CUBORA</string>
+    <string name="tagline">MASTER EVERY TURN.</string>
+    <string name="nav_timer">Timer</string>
+    <string name="nav_statistics">Statistics</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_compete">Compete</string>
+    <string name="nav_profile">Profile</string>
+</resources>
