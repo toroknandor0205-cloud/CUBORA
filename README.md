@@ -2,41 +2,31 @@
 
 **MASTER EVERY TURN.**
 
-Premium all-in-one speedcubing and Rubik's Cube companion for Android.
+Premium all-in-one speedcubing companion for Android.
 
-## Phase 1 Status
+## Current Status — v0.4.0 (Phases 1–4)
 
-- Project foundation complete
-- Custom dark premium design system (exact palette)
-- Five-tab bottom navigation (Timer is default)
-- GitHub Actions remote build pipeline
-- Installable debug APK via Actions artifacts
+- Full speedcubing timer (hold-to-start, inspection, +2 / DNF, sessions)
+- Scramble generator (3×3 + 2×2)
+- Room database + persistent solve history
+- Real statistics (mean, Ao5, Ao12, Ao50, best/worst, std dev, DNFs)
+- Academy with seeded real algorithms (Beginner, 2-Look OLL/PLL, Full PLL highlights)
+- Custom dark premium design system
+- Five-tab navigation
+- Fully offline — no account required
 
-## Build the APK from your Android phone (no PC / no Android Studio)
+## Build the APK from your phone
 
-1. Open this repository on GitHub (mobile browser or GitHub app).
-2. Go to the **Actions** tab.
-3. Select **CUBORA Android Build**.
-4. Tap **Run workflow** → **Run workflow**.
-5. Wait for the green checkmark (usually 4–10 minutes).
-6. Open the successful run.
-7. Under **Artifacts**, download **CUBORA-Android-APK**.
-8. Unzip the file on your phone.
-9. Install `app-debug.apk` (allow installs from unknown sources if prompted).
+1. Open https://github.com/toroknandor0205-cloud/CUBORA
+2. Go to **Actions**
+3. Select **CUBORA Android Build**
+4. **Run workflow**
+5. Wait for green check
+6. Download **CUBORA-Android-APK** artifact
+7. Install `app-debug.apk`
 
-The workflow also runs automatically on every push to `main`.
+## Next
 
-## Repository
-
-https://github.com/toroknandor0205-cloud/CUBORA
-
-## Next phases
-
-- **Phase 2** — Full timer engine, scramble generator, sessions, Room persistence
-- **Phase 3** — Statistics engine + charts + records
-- **Phase 4** — Academy + algorithm library
-- **Phase 5** — Interactive 3D Cube Studio
-- **Phase 6** — Challenges & competition features
-- **Phase 7** — Collection, Bluetooth architecture, final polish
-
-All development continues through this repository + GitHub Actions.
+- Phase 5 — Interactive 3D Cube Studio
+- Phase 6 — Challenges & competition
+- Phase 7 — Collection + Bluetooth architecture
